@@ -1,0 +1,8 @@
+python -m venv CLASS
+.\CLASS\Scripts\activate
+python -m ensurepip --upgrade
+pip install setuptools
+python -m pip install paddlepaddle==2.6.1 -i https://pypi.tuna.tsinghua.edu.cn/simple
+git clone https://gitee.com/PaddlePaddle/PaddleClas.git
+cd PaddleClas
+pip install --upgrade -r requirements.txt
